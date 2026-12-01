@@ -430,7 +430,7 @@ const BreathingExercise = () => {
           phase={phase}
           currentRepetition={currentRepetition}
           onToggle={handleToggle}
-          onReset={handleReset}
+          onReset={handleResetButton}
           isAuthenticated={!!user}
           remainingSessions={remainingSessions}
         />
