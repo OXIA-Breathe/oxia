@@ -24,6 +24,7 @@ export type Database = {
           user_email: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -53,6 +54,7 @@ export type Database = {
           session_count: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           device_fingerprint?: string | null
@@ -83,6 +85,7 @@ export type Database = {
           total_duration: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           breath_count: number
           created_at?: string
@@ -128,6 +131,7 @@ export type Database = {
           updated_at: string
           when_to_use: string[] | null
         }
+        ComputedFields: never
         Insert: {
           common_mistakes?: string[] | null
           created_at?: string
@@ -179,6 +183,7 @@ export type Database = {
           logged_in: boolean
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           completed_breath_session?: boolean
           created_at?: string
@@ -209,6 +214,7 @@ export type Database = {
           session_id: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -251,6 +257,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           days: number[]
@@ -280,6 +287,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           enabled?: boolean
@@ -312,6 +320,7 @@ export type Database = {
           trial_started_at: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -356,6 +365,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           expires_at?: string | null
@@ -402,6 +412,7 @@ export type Database = {
           trace_id: string | null
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           error_message?: string | null
@@ -439,6 +450,7 @@ export type Database = {
           unlocked_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           achievement_id: string
           achievement_type: string
@@ -476,6 +488,7 @@ export type Database = {
           user_id: string
           when_to_use: string[] | null
         }
+        ComputedFields: never
         Insert: {
           common_mistakes?: string[] | null
           created_at?: string
@@ -524,6 +537,7 @@ export type Database = {
           is_custom: boolean
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           exercise_id: string
@@ -557,6 +571,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           current_breath_streak?: number
@@ -600,6 +615,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           consistency_days?: number
           consistency_insight: string
